@@ -1,6 +1,7 @@
 # Toimistosovellukset
 * Microsoft office täydellisenä paikallisena asennuksena
 * PdfGear
+* Microsoft Teams for School and Work
 
 # Tietoliikenne ja tiedonsiirto
 * PuTTY
@@ -22,6 +23,8 @@ Orange Data Mining
 # Digitaalinen media
 * Fusion 360
 * Davinci Resolve 18
+* OBS Studio
+* ATEM Software Control
 
 # Apuohjelmat
 * 7-zip
