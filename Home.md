@@ -23,3 +23,9 @@ Lenovo ThinkCentre M270 -koneessa BIOS-asetuksiin päästään seuraavasti:
 
 HP Elite Desk 800 G4 TWR -koneessa BIOS-asetuksia voidaan muuttaa seuraavalla tavalla:
 * Kun kone käynnistyy paina `F10`-näppäintä
+
+Käynnistysjärjestyksen avulla määritellään, miltä laitteelta tietokone käynnistyy. Oletuksena on yleensä käynnistys kiintolevyltä ja sen jälkeen verkosta saatavalla käynnistystiedostolla. USB-laitteelta ja DVD-asemalta käynnistys on yleensä tietoturvasyistä estetty. Jos kiintolevy on tyhjä, voidaan käyttää järjestystä kiintolevy - USB-laite - verkkokortti. Jos kiintolevyllä on ennestään käyttöjärjestelmä, USB-laite pitää määritellä ensimmäiseksi käynnistyslaitteeksi:
+
+![Käynnistysjärjestys](https://github.com/Raision-seudun-koulutuskuntayhtyma/A251Workstation/assets/24242044/7d839272-efcb-4044-80eb-6008ae87f756)
+
+
