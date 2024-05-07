@@ -20,10 +20,10 @@ Käyttöjärjestelmä asennetaan USB-laitteelta ja se saadaan käynnistäväksi 
 Oppilaitoksen koneissa käynnistäminen USB-laitteelta on estetty BIOS-asetuksissa. Asennuksen mahdollistamiseksi on muutettava käynnistysasetuksia.
 
 Lenovo ThinkCentre M270 -koneessa BIOS-asetuksiin päästään seuraavasti:
-* Kun kone käynnistyy paina `F1`-näppäintä
+* Kun kone käynnistyy, paina `F1`-näppäintä
 
 HP Elite Desk 800 G4 TWR -koneessa BIOS-asetuksia voidaan muuttaa seuraavalla tavalla:
-* Kun kone käynnistyy paina `F10`-näppäintä
+* Kun kone käynnistyy, paina `F10`-näppäintä
 
 Käynnistysjärjestyksen avulla määritellään, miltä laitteelta tietokone käynnistyy. Oletuksena on yleensä käynnistys kiintolevyltä ja sen jälkeen verkosta saatavalla käynnistystiedostolla. USB-laitteelta ja DVD-asemalta käynnistys on yleensä tietoturvasyistä estetty. Jos kiintolevy on tyhjä, voidaan käyttää järjestystä kiintolevy - USB-laite - verkkokortti. Jos kiintolevyllä on ennestään käyttöjärjestelmä, USB-laite pitää määritellä ensimmäiseksi käynnistyslaitteeksi:
 
