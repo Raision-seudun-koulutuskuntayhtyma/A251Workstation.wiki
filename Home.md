@@ -10,3 +10,9 @@ Käyttöjärjestelmä asennetaan USB-laitteelta ja se saadaan käynnistäväksi 
 * Windows Media Creation tool, https://www.microsoft.com/en-us/software-download/windows10
 * Rufus https://rufus.ie/en/
 * Balena Etcher https://etcher.balena.io/
+
+Oppilaitoksen koneissa käynnistäminen USB-laitteelta on estetty BIOS-asetuksissa. Asennuksen mahdollistamiseksi on muutettava käynnistysasetuksia.
+
+Lenovo ThinkCentre M270 -koneessa BIOS-asetuksiin päästään seuraavasti:
+
+HP Elite Desk 800 G4 TWR -koneessa BIOS-asetuksia voidaan muuttaa seuraavalla tavalla:
