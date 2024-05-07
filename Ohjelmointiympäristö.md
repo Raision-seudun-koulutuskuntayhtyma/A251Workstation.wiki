@@ -8,6 +8,8 @@
 * Qt Designer
 * Bootstrap Studio
 * Node.js
+* Postman
+* Figma
 
 # Tietokantatyökalut
 
