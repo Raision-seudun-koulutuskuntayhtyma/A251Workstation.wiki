@@ -7,7 +7,6 @@
 * Python
 * Qt Designer
 * Bootstrap Studio
-* Docker Desktop
 * Node.js
 
 # Tietokantatyökalut
