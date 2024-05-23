@@ -37,3 +37,4 @@ pgAdmin4 Installation Directory: C:\Program Files\PostgreSQL\16\pgAdmin 4
 Stack Builder Installation Directory: C:\Program Files\PostgreSQL\16
 Installation Log: C:\Users\adm\AppData\Local\Temp\install-postgresql.log
 ```
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/A251Workstation/assets/24242044/edf4dd08-293a-445b-b45e-8b69788df5b3)
