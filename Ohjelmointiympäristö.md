@@ -41,3 +41,6 @@ Installation Log: C:\Users\adm\AppData\Local\Temp\install-postgresql.log
 
 PGBouncher portti 6432
 Apache portti 8080
+
+## SQL Server Express
+Instanssi-nimi: `SQLEXPRESS`
